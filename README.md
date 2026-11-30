@@ -26,6 +26,7 @@ YouTube Music has no standalone Android TV app — on a TV you have to open it i
 - **Sleep Timer** — 15 / 30 / 60 minutes, then playback stops
 - **Three themes** — Dark, Light, Navy
 - **About** — Buy Me a Coffee and website QR codes
+- **Auto-update** — checks GitHub once a day for a new version and asks before downloading; or check any time from Settings → Check for updates
 
 ## Install on your TV
 
@@ -33,7 +34,7 @@ The app is a standard Android TV APK. Pick the easiest method:
 
 ### Option A — Downloader (AFTVnews)
 1. Install **Downloader** from the Play Store (Android TV / Google TV) or Amazon Appstore (Fire TV).
-2. Open Downloader and enter code **5521093** (or the APK link from the latest release below).
+2. Open Downloader and enter code **6295011** (or the APK link from the latest release below).
 3. Tap **Go** to download, then **Install** (allow "Install unknown apps" for Downloader if asked).
 
 ### Option B — Send Files to TV
@@ -50,9 +51,13 @@ Requires Android 5.0+ (Android TV / Google TV). The app appears as **Nhạc YouT
 
 Get the APK from the latest release on the [Releases](../../releases) page.
 
-**Latest: v1.1.3** — `NhacYouTubeTV-ToanNguyen-v1.1.3.apk`, 98,952 bytes, SHA-256 `6c88b87cb64101646ba9a3a822b024e777dc2774bd38e93390eee32ff3075dcf`, versionCode 7. Installed and verified on a real Vodafone TV box (Android TV 9).
+**Latest: v1.1.4** — `NhacYouTubeTV-ToanNguyen-v1.1.4.apk`, 103,048 bytes, SHA-256 `56cd8741792c3be7d3a1715ba6172a11002552bc282c3aa102a0a5ba3c3cb7b2`, versionCode 8. Installed and verified on a real Vodafone TV box (Android TV 9).
 
 ## Changelog
+
+### v1.1.4
+- Fixed search: the first result can now be selected — pressing UP from the second result reaches the first one (before, focus vanished and the list went dead)
+- NEW: Auto-update — the app checks GitHub once a day for a new version and asks before downloading; or check any time from Settings → Check for updates
 
 ### v1.1.3
 - Fixed the long-press track menu: DPAD DOWN no longer escapes into the list behind the menu on Queue, History, Favorites and Playlist Detail — all menu items are now reachable, and pressing DOWN past the last item stays in the menu
